@@ -13,7 +13,7 @@ public class SceneManager : MonoBehaviour
     public float offsetY = 2.5f;
 
     public float originalX = -3f;
-    public float originalY = 0;
+    public float originalY = -2.5f;
 
     public MemoryCard card;
 
@@ -82,15 +82,14 @@ public class SceneManager : MonoBehaviour
         {
             firstRevealedCard = card;
             Debug.Log("FirstRevealedCard ID=" + firstRevealedCard.getID());
-            step++;
-            stepText.text = "Step:" + score;
-            StartCoroutine(CheckMatch());
         }
         else
         {
             secondRevealedCard = card;
             Debug.Log("secondRevealedCard ID=" + secondRevealedCard.getID());
             StartCoroutine(CheckMatch());
+            step++;
+            stepText.text = "Step:" + step;
         }
     }
 

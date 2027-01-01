@@ -921,7 +921,7 @@ MonoBehaviour:
   offsetX: 2
   offsetY: 2.5
   originalX: -3
-  originalY: 0
+  originalY: -2.5
   card: {fileID: 7875836741528194859, guid: a9c375ff70427044790c21ab03c37258, type: 3}
   images:
   - {fileID: -5190212765901810834, guid: b294a185ef5982b48a184018cb90a4fd, type: 3}
